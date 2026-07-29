@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/components/TaskStats.jsx", "app/components/TaskList.jsx", "app/components/TaskForm.jsx", "app/components/TaskCard.jsx", "app/components/Header.jsx", "app/components/FilterButtons.jsx", "app/components/Footer.jsx"  ],
   "exclude": ["node_modules"]
 }
